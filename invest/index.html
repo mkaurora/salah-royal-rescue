@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Usul · أصول</title>
+  <meta name="description" content="Learn and test real-estate and private investing, in English and Arabic. Works offline.">
+  <meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10161C" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Usul">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Nunito-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    (function () {
+      try {
+        var d = document.documentElement;
+        var lang = JSON.parse(localStorage.getItem('usul.lang') || 'null');
+        var theme = JSON.parse(localStorage.getItem('usul.theme') || '"system"');
+        if (lang === 'ar') { d.lang = 'ar'; d.dir = 'rtl'; }
+        var dark = theme === 'dark' || (theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+        d.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <main id="main" class="app" tabindex="-1" aria-live="polite"></main>
+    <nav class="tabbar" id="tabbar" hidden></nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="update-banner" id="update-banner" hidden>
+    <button type="button" id="update-btn" class="update-btn"></button>
+  </div>
+  <noscript><p class="noscript">Usul needs JavaScript to run.</p></noscript>
+
+  <script src="version.js"></script>
+  <script src="data/glossary.js"></script>
+  <script src="data/categories/01-multifamily.js"></script>
+  <script src="data/categories/02-commercial.js"></script>
+  <script src="data/categories/03-reits.js"></script>
+  <script src="data/categories/04-private-equity.js"></script>
+  <script src="data/categories/05-venture.js"></script>
+  <script src="data/categories/06-private-credit.js"></script>
+  <script src="data/categories/07-underwriting.js"></script>
+  <script src="data/categories/08-syndication.js"></script>
+  <script src="data/categories/09-funds.js"></script>
+  <script src="data/categories/10-valuation.js"></script>
+  <script src="data/categories/11-tax-legal.js"></script>
+  <script src="data/categories/12-islamic.js"></script>
+  <script src="data/categories/13-markets.js"></script>
+  <script src="data/categories/14-portfolio.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
