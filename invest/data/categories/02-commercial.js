@@ -173,6 +173,95 @@
             "cap-rate",
             "noi"
           ]
+        },
+        {
+          "id": "cre-b-c09",
+          "title": {
+            "en": "Equity multiple",
+            "ar": "مضاعف حقوق الملكية"
+          },
+          "body": {
+            "en": "The equity multiple is the total cash an investor receives — operating distributions plus sale or refinance proceeds — divided by the total cash equity invested. If you invest 1,000,000 and later receive 2,000,000 in all, the multiple is 2.0x: you doubled your cash. The measure answers “how much did I get back?” It does not answer “how quickly?” A 2.0x over three years and a 2.0x over seven years look identical on this metric, even though the first result is much stronger once time is taken into account. That is why commercial real-estate investors read the equity multiple next to a time-sensitive measure such as IRR, not on its own.",
+            "ar": "مضاعف حقوق الملكية هو إجمالي النقد الذي يستلمه المستثمر — التوزيعات التشغيلية مضافًا إليها حصيلة البيع أو إعادة التمويل — مقسومًا على إجمالي النقد المستثمر. فإذا استثمرت 1,000,000 ثم استلمت 2,000,000 إجمالًا، فالمضاعف 2.0x: أي أنك ضاعفت نقدك. والمقياس يجيب عن سؤال «كم استرددت؟» ولا يجيب عن «بأي سرعة؟». فمضاعف 2.0x خلال ثلاث سنوات ومضاعف 2.0x خلال سبع سنوات يبدوان متطابقين هنا، مع أن النتيجة الأولى أقوى بكثير حين يُؤخذ الزمن في الحسبان. ولهذا يقرأ مستثمرو العقار التجاري المضاعف إلى جانب مقياس حسّاس للزمن مثل IRR، لا بمفرده."
+          },
+          "takeaway": {
+            "en": "The equity multiple says how much cash came back, not how fast.",
+            "ar": "مضاعف حقوق الملكية يقول كم عاد من النقد، لا بأي سرعة."
+          },
+          "source": {
+            "title": "Investopedia: Internal Rate of Return (IRR)",
+            "url": "https://www.investopedia.com/terms/i/irr.asp"
+          },
+          "terms": [
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-b-c10",
+          "title": {
+            "en": "IRR: a time-sensitive return",
+            "ar": "IRR: عائد حسّاس للزمن"
+          },
+          "body": {
+            "en": "The internal rate of return, or IRR, is the annual discount rate that makes the net present value of every cash flow on a deal equal zero. Because each inflow and outflow is discounted by when it occurs, IRR reflects the timing of cash and the time value of money. Receiving the same total profit sooner produces a higher IRR than receiving it later. That is why IRR, not the equity multiple, is the usual choice when you want a time-sensitive metric to compare two deals. IRR has limits too: a quick, small gain can flatter the rate, and the maths assumes interim cash can be reinvested at the same IRR. Read it together with the multiple, not instead of it.",
+            "ar": "معدل العائد الداخلي، أو IRR، هو معدل الخصم السنوي الذي يجعل صافي القيمة الحالية لكل تدفق نقدي في الصفقة يساوي صفرًا. ولأن كل تدفق داخل أو خارج يُخصم بحسب توقيته، فإن IRR يعكس توقيت النقد والقيمة الزمنية للنقود. فالحصول على الربح الإجمالي نفسه في وقت أبكر يعطي IRR أعلى من الحصول عليه لاحقًا. ولهذا يُختار IRR، لا مضاعف حقوق الملكية، عندما تريد مقياسًا حسّاسًا للزمن لمقارنة صفقتين. ولـ IRR حدود أيضًا: فقد يتجمّل المعدل بمكسب صغير سريع، وتفترض المعادلة أن النقد المرحلي يمكن إعادة استثماره بالمعدل نفسه. فاقرأه مع المضاعف، لا بدلًا منه."
+          },
+          "takeaway": {
+            "en": "IRR accounts for when cash arrives; the equity multiple does not.",
+            "ar": "IRR يراعي توقيت وصول النقد؛ أما مضاعف حقوق الملكية فلا يفعل."
+          },
+          "source": {
+            "title": "Investopedia: Internal Rate of Return (IRR)",
+            "url": "https://www.investopedia.com/terms/i/irr.asp"
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-b-c11",
+          "title": {
+            "en": "Loan-to-value (LTV)",
+            "ar": "نسبة القرض إلى القيمة (LTV)"
+          },
+          "body": {
+            "en": "Loan-to-value, or LTV, is the loan amount divided by the property’s value. Value is usually an appraised market value or the purchase price and, after a development or renovation, may be the as-completed or stabilised value. A 12,000,000 loan on a property valued at 20,000,000 is a 60% LTV. A lower LTV generally means more owner equity sits beneath the loan, giving the lender a larger cushion if values fall. Permanent lenders on standing, income-producing buildings typically focus on LTV and income tests such as DSCR. LTV is not the same as loan-to-cost (LTC), which divides the loan by total project cost rather than by value.",
+            "ar": "نسبة القرض إلى القيمة، أو LTV، هي مبلغ القرض مقسومًا على قيمة العقار. وتكون القيمة عادةً قيمة سوقية مقدّرة أو سعر الشراء، وبعد التطوير أو التجديد قد تكون القيمة بعد الإنجاز أو بعد الاستقرار. فقرض قدره 12,000,000 على عقار قيمته 20,000,000 يعني LTV بنسبة 60%. وLTV الأدنى يعني عمومًا أن حقوق ملكية أكبر تجلس تحت القرض، فيمنح المقرض هامش أمان أوسع إن هبطت القيم. ويركز المقرضون الدائمون على المباني القائمة المدرّة للدخل عادةً على LTV واختبارات الدخل مثل DSCR. وLTV ليست نسبة القرض إلى التكلفة (LTC)، التي تقسم القرض على إجمالي تكلفة المشروع لا على القيمة."
+          },
+          "takeaway": {
+            "en": "LTV = loan ÷ property value (appraised, market, or stabilised).",
+            "ar": "LTV = القرض ÷ قيمة العقار (المقدّرة أو السوقية أو المستقرة)."
+          },
+          "source": {
+            "title": "Investopedia: Loan-to-Value (LTV) Ratio",
+            "url": "https://www.investopedia.com/terms/l/loantovalue.asp"
+          },
+          "terms": [
+            "ltv"
+          ]
+        },
+        {
+          "id": "cre-b-c12",
+          "title": {
+            "en": "Loan-to-cost (LTC)",
+            "ar": "نسبة القرض إلى التكلفة (LTC)"
+          },
+          "body": {
+            "en": "Loan-to-cost, or LTC, is the loan amount divided by total project cost. On a development or heavy-rehab project, total cost usually means land or the purchase price, plus hard construction costs, plus soft costs such as professional fees, permits and often financing and contingency. A 12,000,000 loan against 16,000,000 of total cost is a 75% LTC. Construction and development lenders mainly size the loan on LTC, because the building is not finished and today’s market value is not yet the right denominator. They often also check loan-to-(as-completed or stabilised) value. In common US construction-lending practice the two tests are used together; exact limits vary by lender and by country.",
+            "ar": "نسبة القرض إلى التكلفة، أو LTC، هي مبلغ القرض مقسومًا على إجمالي تكلفة المشروع. وفي مشروع تطوير أو تجديد ثقيل تشمل التكلفة الإجمالية عادةً الأرض أو سعر الشراء، مضافًا إليها تكاليف البناء المباشرة (hard costs) والتكاليف غير المباشرة (soft costs) مثل الأتعاب المهنية والرخص وغالبًا التمويل والطوارئ. فقرض قدره 12,000,000 مقابل تكلفة إجمالية 16,000,000 يعني LTC بنسبة 75%. ويحدد مقرضو الإنشاء والتطوير حجم القرض أساسًا على LTC، لأن المبنى لم يكتمل بعد وليست القيمة السوقية الحالية المقام المناسب. وكثيرًا ما يفحصون أيضًا نسبة القرض إلى القيمة بعد الإنجاز أو بعد الاستقرار. وفي الممارسة الأميركية الشائعة لقروض الإنشاء يُستخدم الاختباران معًا؛ أما الحدود الدقيقة فتختلف بحسب المقرض والدولة."
+          },
+          "takeaway": {
+            "en": "LTC = loan ÷ total project cost; development lenders mainly size on it.",
+            "ar": "LTC = القرض ÷ إجمالي تكلفة المشروع؛ ومقرضو التطوير يحددون الحجم أساسًا عليها."
+          },
+          "source": {
+            "title": "Investopedia: Loan-to-Cost (LTC) Ratio",
+            "url": "https://www.investopedia.com/terms/l/loan-to-cost-ratio-ltc.asp"
+          },
+          "terms": [
+            "ltc"
+          ]
         }
       ],
       "questions": [
@@ -730,6 +819,157 @@
             "en": "Retail performance is local and specific: the anchor, the mix of shops, access and how people shop in that area all matter.",
             "ar": "أداء التجزئة محلي وخاص: المستأجر الرئيسي ومزيج المحلات وسهولة الوصول وطريقة تسوق الناس في المنطقة كلها مهمة."
           }
+        },
+        {
+          "id": "cre-b-q21",
+          "type": "mc",
+          "q": {
+            "en": "What does the equity multiple measure on a real-estate deal?",
+            "ar": "ماذا يقيس مضاعف حقوق الملكية في صفقة عقارية؟"
+          },
+          "options": {
+            "en": [
+              "The annual yield in the first year only",
+              "The loan amount divided by project cost",
+              "Total cash received divided by total cash equity invested",
+              "The discount rate that sets net present value to zero"
+            ],
+            "ar": [
+              "العائد السنوي في السنة الأولى فقط",
+              "مبلغ القرض مقسومًا على تكلفة المشروع",
+              "إجمالي النقد المستلم مقسومًا على إجمالي حقوق الملكية النقدية المستثمرة",
+              "معدل الخصم الذي يجعل صافي القيمة الحالية صفرًا"
+            ]
+          },
+          "answer": 2,
+          "explain": {
+            "en": "Equity multiple = total cash back ÷ total cash in. It is a size measure, not a rate, and it ignores when the cash arrived.",
+            "ar": "مضاعف حقوق الملكية = إجمالي النقد العائد ÷ إجمالي النقد المستثمر. وهو مقياس للحجم لا للمعدل، ويتجاهل توقيت وصول النقد."
+          },
+          "terms": [
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-b-q22",
+          "type": "mc",
+          "q": {
+            "en": "What is the internal rate of return (IRR)?",
+            "ar": "ما معدل العائد الداخلي (IRR)؟"
+          },
+          "options": {
+            "en": [
+              "Total cash received divided by total cash invested",
+              "The discount rate that makes the net present value of all cash flows equal zero",
+              "Net operating income divided by purchase price",
+              "The loan amount divided by appraised value"
+            ],
+            "ar": [
+              "إجمالي النقد المستلم مقسومًا على إجمالي النقد المستثمر",
+              "معدل الخصم الذي يجعل صافي القيمة الحالية لكل التدفقات النقدية يساوي صفرًا",
+              "صافي الدخل التشغيلي مقسومًا على سعر الشراء",
+              "مبلغ القرض مقسومًا على القيمة المقدّرة"
+            ]
+          },
+          "answer": 1,
+          "explain": {
+            "en": "IRR is the discount rate that sets NPV to zero, so it accounts for the timing of cash flows and the time value of money. The equity multiple does not.",
+            "ar": "IRR هو معدل الخصم الذي يجعل صافي القيمة الحالية صفرًا، لذا يراعي توقيت التدفقات والقيمة الزمنية للنقود. أما مضاعف حقوق الملكية فلا يفعل."
+          },
+          "terms": [
+            "irr"
+          ]
+        },
+        {
+          "id": "cre-b-q23",
+          "type": "mc",
+          "q": {
+            "en": "A lender advances 12,000,000 on a property appraised at 20,000,000. What is the LTV?",
+            "ar": "يقدم مقرض 12,000,000 على عقار قُيّم بـ 20,000,000. كم تبلغ نسبة LTV؟"
+          },
+          "options": {
+            "en": [
+              "60%",
+              "75%",
+              "40%",
+              "167%"
+            ],
+            "ar": [
+              "60%",
+              "75%",
+              "40%",
+              "167%"
+            ]
+          },
+          "answer": 0,
+          "explain": {
+            "en": "LTV = loan ÷ property value = 12,000,000 ÷ 20,000,000 = 60%. Do not divide by project cost; that would be LTC.",
+            "ar": "LTV = القرض ÷ قيمة العقار = 12,000,000 ÷ 20,000,000 = 60%. ولا تقسم على تكلفة المشروع؛ فتلك هي LTC."
+          },
+          "terms": [
+            "ltv"
+          ]
+        },
+        {
+          "id": "cre-b-q24",
+          "type": "mc",
+          "q": {
+            "en": "How is loan-to-cost (LTC) calculated?",
+            "ar": "كيف تُحسب نسبة القرض إلى التكلفة (LTC)؟"
+          },
+          "options": {
+            "en": [
+              "Loan divided by as-completed value only",
+              "Net operating income divided by loan amount",
+              "Total project cost divided by the loan",
+              "Loan divided by total project cost (land plus hard and soft costs)"
+            ],
+            "ar": [
+              "القرض مقسومًا على القيمة بعد الإنجاز فقط",
+              "صافي الدخل التشغيلي مقسومًا على مبلغ القرض",
+              "إجمالي تكلفة المشروع مقسومًا على القرض",
+              "القرض مقسومًا على إجمالي تكلفة المشروع (الأرض مضافًا إليها التكاليف المباشرة وغير المباشرة)"
+            ]
+          },
+          "answer": 3,
+          "explain": {
+            "en": "LTC = loan ÷ total project cost. Cost usually includes land, hard costs and soft costs. Inverting the ratio, or using value in the denominator, is a common trap.",
+            "ar": "LTC = القرض ÷ إجمالي تكلفة المشروع. وتشمل التكلفة عادةً الأرض والتكاليف المباشرة وغير المباشرة. وعكس النسبة، أو استخدام القيمة في المقام، فخ شائع."
+          },
+          "terms": [
+            "ltc"
+          ]
+        },
+        {
+          "id": "cre-b-q25",
+          "type": "mc",
+          "q": {
+            "en": "Which return metric ignores the timing of cash flows?",
+            "ar": "أي مقياس عائد يتجاهل توقيت التدفقات النقدية؟"
+          },
+          "options": {
+            "en": [
+              "IRR",
+              "Equity multiple",
+              "Net present value",
+              "A discounted cash-flow value"
+            ],
+            "ar": [
+              "معدل العائد الداخلي (IRR)",
+              "مضاعف حقوق الملكية",
+              "صافي القيمة الحالية",
+              "قيمة التدفقات النقدية المخصومة"
+            ]
+          },
+          "answer": 1,
+          "explain": {
+            "en": "The equity multiple is total cash back over cash in, so two deals with the same multiple can have very different timing. IRR and NPV both care about when cash arrives.",
+            "ar": "مضاعف حقوق الملكية هو إجمالي النقد العائد على النقد المستثمر، لذا قد تختلف صفقتان بالمضاعف نفسه اختلافًا كبيرًا في التوقيت. أما IRR وصافي القيمة الحالية فيهتمان بموعد وصول النقد."
+          },
+          "terms": [
+            "equity-multiple",
+            "irr"
+          ]
         }
       ]
     },
@@ -893,6 +1133,52 @@
             "title": "Investopedia: Revenue Per Available Room (RevPAR)",
             "url": "https://www.investopedia.com/terms/r/revpar.asp"
           }
+        },
+        {
+          "id": "cre-i-c09",
+          "title": {
+            "en": "A time-sensitive metric: IRR or multiple?",
+            "ar": "مقياس حسّاس للزمن: IRR أم المضاعف؟"
+          },
+          "body": {
+            "en": "A common commercial real-estate interview question asks: if you want a time-sensitive metric to analyse the returns on two different deals, would you use equity multiple or IRR? The standard answer is IRR. The equity multiple only compares total cash out with total cash back; it is silent on whether that cash arrived in three years or seven. IRR is the discount rate that sets the net present value of the cash-flow stream to zero, so it embeds the timing of every inflow and outflow and the time value of money. Two deals can share the same 2.0x multiple and still have very different IRRs if one exits earlier. Investors still want both numbers: a high IRR on a tiny, quick profit may matter less than a solid multiple earned over a sensible hold.",
+            "ar": "سؤال شائع في مقابلات العقار التجاري: إذا أردت مقياسًا حسّاسًا للزمن لتحليل عوائد صفقتين مختلفتين، أتستخدم مضاعف حقوق الملكية أم IRR؟ والإجابة المعيارية هي IRR. فمضاعف حقوق الملكية يقارن فقط إجمالي النقد الخارج بإجمالي النقد العائد، وهو صامت عن وصول ذلك النقد في ثلاث سنوات أو في سبع. أما IRR فهو معدل الخصم الذي يجعل صافي القيمة الحالية لسلسلة التدفقات صفرًا، فيضمّن توقيت كل تدفق والقيمة الزمنية للنقود. وقد تتشارك صفقتان المضاعف 2.0x نفسه وتختلف IRR اختلافًا كبيرًا إذا خرجت إحداهما أبكر. ومع ذلك يريد المستثمرون الرقمين: فـ IRR مرتفع على ربح صغير سريع قد يقل أهمية عن مضاعف متين تحقق على فترة احتفاظ معقولة."
+          },
+          "takeaway": {
+            "en": "For a time-sensitive comparison of two deals, use IRR, and still read the multiple.",
+            "ar": "لمقارنة حسّاسة للزمن بين صفقتين استخدم IRR، واقرأ المضاعف أيضًا."
+          },
+          "source": {
+            "title": "Investopedia: Internal Rate of Return (IRR)",
+            "url": "https://www.investopedia.com/terms/i/irr.asp"
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-i-c10",
+          "title": {
+            "en": "LTV vs LTC on development loans",
+            "ar": "LTV مقابل LTC في قروض التطوير"
+          },
+          "body": {
+            "en": "Another common interview question asks what separates LTV from LTC, and which metric you would use if you were lending on a development project. LTV is loan divided by property value (appraised, market, or as-completed / stabilised). LTC is loan divided by total project cost: land plus hard costs plus soft costs. The same loan can look different on each test. If cost is 16,000,000, completed value is 20,000,000 and the loan is 12,000,000, LTC is 75% while as-completed LTV is 60%. Development and construction lenders mainly size the loan on LTC, because value is still being created. In common US construction-lending practice they also cap loan-to-(as-completed or stabilised) value, and the tighter test often binds. Customary limits vary by lender and country.",
+            "ar": "وسؤال مقابلات شائع آخر يسأل عما يفرّق LTV عن LTC، وأي مقياس تستخدم إذا كنت تُقرض مشروع تطوير. فـ LTV هي القرض مقسومًا على قيمة العقار (المقدّرة أو السوقية أو بعد الإنجاز / الاستقرار). وLTC هي القرض مقسومًا على إجمالي تكلفة المشروع: الأرض مضافًا إليها التكاليف المباشرة وغير المباشرة. وقد يبدو القرض نفسه مختلفًا في كل اختبار. فإذا كانت التكلفة 16,000,000 والقيمة بعد الإنجاز 20,000,000 والقرض 12,000,000، فإن LTC تبلغ 75% بينما LTV بعد الإنجاز 60%. ويحدد مقرضو التطوير والإنشاء حجم القرض أساسًا على LTC، لأن القيمة ما زالت تُبنى. وفي الممارسة الأميركية الشائعة لقروض الإنشاء يضعون أيضًا سقفًا لنسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار، وغالبًا ما يُقيّد الاختبار الأضيق. أما الحدود المعتادة فتختلف بحسب المقرض والدولة."
+          },
+          "takeaway": {
+            "en": "LTC uses cost; LTV uses value. Development lenders mainly size on LTC, and often also check as-completed value.",
+            "ar": "LTC تستخدم التكلفة وLTV تستخدم القيمة. ومقرضو التطوير يحددون الحجم أساسًا على LTC، وكثيرًا ما يفحصون القيمة بعد الإنجاز أيضًا."
+          },
+          "source": {
+            "title": "Investopedia: Loan-to-Cost (LTC) Ratio",
+            "url": "https://www.investopedia.com/terms/l/loan-to-cost-ratio-ltc.asp"
+          },
+          "terms": [
+            "ltv",
+            "ltc"
+          ]
         }
       ],
       "questions": [
@@ -1404,6 +1690,99 @@
           "terms": [
             "cap-rate"
           ]
+        },
+        {
+          "id": "cre-i-q21",
+          "type": "mc",
+          "q": {
+            "en": "Interview question: if I want a time-sensitive metric to analyse the returns on two different deals, would I use equity multiple or IRR?",
+            "ar": "سؤال مقابلة: إذا أردت مقياسًا حسّاسًا للزمن لتحليل عوائد صفقتين مختلفتين، أتستخدم مضاعف حقوق الملكية أم IRR؟"
+          },
+          "options": {
+            "en": [
+              "Equity multiple, because it shows total cash returned",
+              "IRR, because it accounts for the timing of cash flows and the time value of money",
+              "Either one, because they always rank two deals the same way",
+              "Neither; only the cap rate is time-sensitive"
+            ],
+            "ar": [
+              "مضاعف حقوق الملكية، لأنه يُظهر إجمالي النقد المسترد",
+              "IRR، لأنه يراعي توقيت التدفقات النقدية والقيمة الزمنية للنقود",
+              "أي منهما، لأنهما يرتبان الصفقتين دائمًا بالطريقة نفسها",
+              "لا هذا ولا ذاك؛ معدل الرسملة وحده هو الحسّاس للزمن"
+            ]
+          },
+          "answer": 1,
+          "explain": {
+            "en": "IRR is the time-sensitive metric: it is the discount rate that sets NPV to zero, so earlier cash raises the rate. The equity multiple ignores timing, so the same 2.0x over 3 years and over 7 years look identical.",
+            "ar": "IRR هو المقياس الحسّاس للزمن: فهو معدل الخصم الذي يجعل صافي القيمة الحالية صفرًا، لذا يرفع النقد الأبكر المعدل. أما مضاعف حقوق الملكية فيتجاهل التوقيت، فيبدو المضاعف 2.0x خلال 3 سنوات وخلال 7 سنوات متطابقًا."
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-i-q22",
+          "type": "mc",
+          "q": {
+            "en": "Interview question: what is the difference between LTV and LTC, and if I were lending on a development project, which metric would I mainly use?",
+            "ar": "سؤال مقابلة: ما الفرق بين LTV وLTC، وإذا كنت أُقرض مشروع تطوير، فأي مقياس أستخدمه أساسًا؟"
+          },
+          "options": {
+            "en": [
+              "LTV is loan ÷ property value; LTC is loan ÷ total project cost; development lenders mainly use LTC",
+              "LTV is loan ÷ total project cost; LTC is loan ÷ value; development lenders mainly use LTV",
+              "They are the same ratio under two names, so either may be used",
+              "LTV is the interest cost and LTC is total cost; development lenders use cap rate only"
+            ],
+            "ar": [
+              "LTV هي القرض ÷ قيمة العقار؛ وLTC هي القرض ÷ إجمالي تكلفة المشروع؛ ومقرضو التطوير يستخدمون LTC أساسًا",
+              "LTV هي القرض ÷ إجمالي تكلفة المشروع؛ وLTC هي القرض ÷ القيمة؛ ومقرضو التطوير يستخدمون LTV أساسًا",
+              "هما النسبة نفسها باسمين، لذا يجوز استخدام أي منهما",
+              "LTV هي تكلفة الفائدة وLTC هي التكلفة الإجمالية؛ ومقرضو التطوير يستخدمون معدل الرسملة فقط"
+            ]
+          },
+          "answer": 0,
+          "explain": {
+            "en": "LTV uses value (appraised, market or as-completed / stabilised); LTC uses total project cost (land + hard + soft costs). Development and construction lenders mainly size on LTC. In common US practice they also check loan-to-(as-completed or stabilised) value, and the tighter cap often binds.",
+            "ar": "LTV تستخدم القيمة (المقدّرة أو السوقية أو بعد الإنجاز / الاستقرار)؛ وLTC تستخدم إجمالي تكلفة المشروع (الأرض + التكاليف المباشرة وغير المباشرة). ويحدد مقرضو التطوير والإنشاء الحجم أساسًا على LTC. وفي الممارسة الأميركية الشائعة يفحصون أيضًا نسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار، وغالبًا ما يُلزم السقف الأضيق."
+          },
+          "terms": [
+            "ltv",
+            "ltc"
+          ]
+        },
+        {
+          "id": "cre-i-q23",
+          "type": "mc",
+          "q": {
+            "en": "Why can LTC and as-completed LTV differ on the same development loan?",
+            "ar": "لماذا قد يختلف LTC عن LTV بعد الإنجاز في قرض التطوير نفسه؟"
+          },
+          "options": {
+            "en": [
+              "They cannot differ; cost and completed value are always equal",
+              "Because one ratio uses interest expense as the denominator",
+              "Because one divides by project cost and the other by finished value, which may be higher or lower than cost",
+              "Because LTV is calculated before the loan is drawn"
+            ],
+            "ar": [
+              "لا يمكن أن يختلفا؛ فالتكلفة والقيمة بعد الإنجاز متساويتان دائمًا",
+              "لأن إحدى النسبتين تستخدم مصروف الفائدة مقامًا",
+              "لأن إحداهما تقسم على تكلفة المشروع والأخرى على القيمة المنجزة، وقد تكون أعلى أو أدنى من التكلفة",
+              "لأن LTV تُحسب قبل سحب القرض"
+            ]
+          },
+          "answer": 2,
+          "explain": {
+            "en": "The denominators differ. If completed value exceeds cost, as-completed LTV is lower than LTC on the same loan, which is common when a project is expected to create value.",
+            "ar": "المقامان مختلفان. فإذا تجاوزت القيمة بعد الإنجاز التكلفة، تكون LTV بعد الإنجاز أدنى من LTC على القرض نفسه، وهذا شائع عندما يُتوقع أن يخلق المشروع قيمة."
+          },
+          "terms": [
+            "ltc",
+            "ltv"
+          ]
         }
       ]
     },
@@ -1572,6 +1951,52 @@
           },
           "terms": [
             "cap-rate"
+          ]
+        },
+        {
+          "id": "cre-a-c09",
+          "title": {
+            "en": "Same 2.0x multiple, different IRRs",
+            "ar": "المضاعف 2.0x نفسه وIRR مختلف"
+          },
+          "body": {
+            "en": "A clean way to see why IRR is time-sensitive is to hold the equity multiple fixed and change only the hold period. Suppose two commercial deals each return a 2.0x multiple as a single exit payment, with no interim cash: you invest 1 today and receive 2 at the end. Deal A exits after three years, Deal B after seven. The multiple is 2.0x on both. The IRR solves (1 + IRR)^n = 2. For three years, 2^(1/3) is about 1.2599, so Deal A’s IRR is about 26.0%. For seven years, 2^(1/7) is about 1.1041, so Deal B’s IRR is about 10.4%. The cash profit is the same; only the wait changed. That is why a time-sensitive comparison uses IRR, and why a multiple alone cannot rank the two deals.",
+            "ar": "طريقة واضحة لرؤية حساسية IRR للزمن هي تثبيت مضاعف حقوق الملكية وتغيير فترة الاحتفاظ فقط. افترض أن صفقتين تجاريتين تحققان مضاعف 2.0x دفعة تخارج واحدة بلا نقد مرحلي: تستثمر 1 اليوم وتستلم 2 في النهاية. الصفقة A تخرج بعد ثلاث سنوات، وB بعد سبع. المضاعف 2.0x في الحالتين. وIRR يحل (1 + IRR)^n = 2. فلثلاث سنوات، 2^(1/3) نحو 1.2599، إذن IRR للصفقة A نحو 26.0%. ولسبع سنوات، 2^(1/7) نحو 1.1041، إذن IRR للصفقة B نحو 10.4%. ربح النقد هو نفسه؛ الذي تغيّر هو الانتظار فقط. ولهذا تستخدم المقارنة الحسّاسة للزمن IRR، ولهذا لا يستطيع المضاعف وحده ترتيب الصفقتين."
+          },
+          "takeaway": {
+            "en": "A 2.0x in 3 years is about a 26% IRR; the same 2.0x in 7 years is about 10%.",
+            "ar": "مضاعف 2.0x في 3 سنوات يعادل نحو 26% IRR؛ والمضاعف نفسه في 7 سنوات نحو 10%."
+          },
+          "source": {
+            "title": "Investopedia: Internal Rate of Return (IRR)",
+            "url": "https://www.investopedia.com/terms/i/irr.asp"
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-a-c10",
+          "title": {
+            "en": "Sizing a development loan",
+            "ar": "تحديد حجم قرض التطوير"
+          },
+          "body": {
+            "en": "To underwrite a development loan, add the cost stack first: land, hard costs and soft costs. That sum is total project cost, the denominator for LTC. Separately, take the as-completed or stabilised value — what the finished, leased asset is expected to be worth — as the denominator for LTV. Example: land 4,000,000, hard costs 10,000,000, soft costs 2,000,000, so cost is 16,000,000. A 12,000,000 loan is 75% LTC. If as-completed value is 20,000,000, the same loan is 60% LTV. Construction lenders mainly size on LTC because they are funding cost, not a finished value. In common US practice they also apply a loan-to-(as-completed or stabilised)-value cap, and they lend the lower of the two results. Limits and names vary by market; both tests should be computed, not assumed to match.",
+            "ar": "لاكتتاب قرض تطوير، اجمع أولًا مكدس التكلفة: الأرض والتكاليف المباشرة وغير المباشرة. وهذا المجموع هو إجمالي تكلفة المشروع، أي مقام LTC. وبشكل منفصل، خذ القيمة بعد الإنجاز أو بعد الاستقرار — أي ما يُتوقع أن يستحقه الأصل المنجز المؤجّر — مقامًا لـ LTV. مثال: الأرض 4,000,000، والتكاليف المباشرة 10,000,000، وغير المباشرة 2,000,000، فالتكلفة 16,000,000. وقرض 12,000,000 يعني LTC بنسبة 75%. وإذا كانت القيمة بعد الإنجاز 20,000,000 فالقرض نفسه LTV بنسبة 60%. ويحدد مقرضو الإنشاء الحجم أساسًا على LTC لأنهم يموّلون تكلفة لا قيمةً منجزة. وفي الممارسة الأميركية الشائعة يضعون أيضًا سقفًا لنسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار، ويقرضون الناتج الأدنى بينهما. والحدود والأسماء تختلف بحسب السوق؛ فاحسب الاختبارين ولا تفترض تطابقهما."
+          },
+          "takeaway": {
+            "en": "Compute LTC on cost and LTV on as-completed value; the tighter cap often sets the loan.",
+            "ar": "احسب LTC على التكلفة وLTV على القيمة بعد الإنجاز؛ وغالبًا ما يحدد السقف الأضيق القرض."
+          },
+          "source": {
+            "title": "Investopedia: Loan-to-Cost (LTC) Ratio",
+            "url": "https://www.investopedia.com/terms/l/loan-to-cost-ratio-ltc.asp"
+          },
+          "terms": [
+            "ltc",
+            "ltv"
           ]
         }
       ],
@@ -2077,6 +2502,147 @@
             "en": "ADR = room revenue ÷ rooms sold = 36,000 ÷ 200 = 180. (Occupancy is 200 ÷ 250 = 80%, and RevPAR = 36,000 ÷ 250 = 144 = 0.8 × 180.)",
             "ar": "ADR = إيراد الغرف ÷ الغرف المباعة = 36,000 ÷ 200 = 180. (الإشغال 200 ÷ 250 = 80%، وRevPAR = 36,000 ÷ 250 = 144 = 0.8 × 180.)"
           }
+        },
+        {
+          "id": "cre-a-q22",
+          "type": "calc",
+          "q": {
+            "en": "Two commercial deals each return a 2.0x equity multiple as a single exit payment, with no interim cash. Deal A exits after exactly 3 years. What is Deal A’s IRR, as a percent? Use 2^(1/3) ≈ 1.2599.",
+            "ar": "صفقتان تجاريتان تحقق كل منهما مضاعف حقوق ملكية 2.0x دفعة تخارج واحدة بلا نقد مرحلي. الصفقة A تخرج بعد 3 سنوات تمامًا. ما IRR الصفقة A بالنسبة المئوية؟ استخدم 2^(1/3) ≈ 1.2599."
+          },
+          "answer": 25.99,
+          "tolerance": 0.2,
+          "unit": "%",
+          "decimals": 2,
+          "explain": {
+            "en": "For a single outflow and a single inflow, (1 + IRR)^3 = 2, so 1 + IRR = 2^(1/3) ≈ 1.2599, and IRR ≈ 25.99%, or about 26%. The 2.0x multiple alone does not reveal this rate.",
+            "ar": "لتدفق خارج واحد وتدفق داخل واحد، (1 + IRR)^3 = 2، إذن 1 + IRR = 2^(1/3) ≈ 1.2599، وIRR ≈ 25.99%، أي نحو 26%. والمضاعف 2.0x وحده لا يكشف هذا المعدل."
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-a-q23",
+          "type": "calc",
+          "q": {
+            "en": "The second deal also returns a 2.0x equity multiple as a single exit payment, with no interim cash, but after exactly 7 years. What is Deal B’s IRR, as a percent? Use 2^(1/7) ≈ 1.1041.",
+            "ar": "الصفقة الثانية تحقق أيضًا مضاعف 2.0x دفعة تخارج واحدة بلا نقد مرحلي، لكن بعد 7 سنوات تمامًا. ما IRR الصفقة B بالنسبة المئوية؟ استخدم 2^(1/7) ≈ 1.1041."
+          },
+          "answer": 10.41,
+          "tolerance": 0.15,
+          "unit": "%",
+          "decimals": 2,
+          "explain": {
+            "en": "(1 + IRR)^7 = 2, so 1 + IRR = 2^(1/7) ≈ 1.1041, and IRR ≈ 10.41%. Same 2.0x multiple as Deal A, much lower IRR, because the wait is longer. A time-sensitive comparison therefore uses IRR.",
+            "ar": "(1 + IRR)^7 = 2، إذن 1 + IRR = 2^(1/7) ≈ 1.1041، وIRR ≈ 10.41%. المضاعف 2.0x نفسه كما في الصفقة A، لكن IRR أدنى بكثير لأن الانتظار أطول. لذا تستخدم المقارنة الحسّاسة للزمن IRR."
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-a-q24",
+          "type": "mc",
+          "q": {
+            "en": "Two deals each return 2.0x equity. Deal A does it in 3 years and Deal B in 7 years, as a single exit with no interim cash. Which statement is right?",
+            "ar": "صفقتان تحقق كل منهما 2.0x حقوق ملكية. الصفقة A في 3 سنوات وB في 7 سنوات، دفعة تخارج واحدة بلا نقد مرحلي. أي عبارة صحيحة؟"
+          },
+          "options": {
+            "en": [
+              "The IRRs are the same, because the multiples match",
+              "Deal B has the higher IRR, because investors wait longer",
+              "Deal A has the higher IRR, because the same gain arrives sooner",
+              "IRR cannot be computed unless there is annual cash flow"
+            ],
+            "ar": [
+              "معدل IRR متساوٍ لأن المضاعفين متطابقان",
+              "للصفقة B معدل IRR أعلى لأن المستثمرين ينتظرون أطول",
+              "للصفقة A معدل IRR أعلى لأن المكسب نفسه يصل أبكر",
+              "لا يمكن حساب IRR ما لم يكن هناك تدفق نقدي سنوي"
+            ]
+          },
+          "answer": 2,
+          "explain": {
+            "en": "The same 2.0x over a shorter hold is a higher annualised rate: about 26% in 3 years versus about 10% in 7 years. Multiple ignores time; IRR does not. Interim cash is not required to compute an IRR.",
+            "ar": "المضاعف 2.0x نفسه على فترة أقصر يعني معدلًا سنويًا أعلى: نحو 26% في 3 سنوات مقابل نحو 10% في 7 سنوات. المضاعف يتجاهل الزمن؛ وIRR لا يتجاهله. ولا يُشترط نقد مرحلي لحساب IRR."
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
+        },
+        {
+          "id": "cre-a-q25",
+          "type": "calc",
+          "q": {
+            "en": "A development project has land cost of 4,000,000, hard costs of 10,000,000 and soft costs of 2,000,000. The construction loan is 12,000,000. What is the LTC, in percent?",
+            "ar": "مشروع تطوير تكلفته للأرض 4,000,000، والتكاليف المباشرة 10,000,000، وغير المباشرة 2,000,000. وقرض الإنشاء 12,000,000. كم تبلغ نسبة LTC بالمئة؟"
+          },
+          "answer": 75,
+          "tolerance": 0.05,
+          "unit": "%",
+          "decimals": 1,
+          "explain": {
+            "en": "Total project cost = 4,000,000 + 10,000,000 + 2,000,000 = 16,000,000. LTC = 12,000,000 ÷ 16,000,000 × 100 = 75%. Do not use the as-completed value here; that is the LTV denominator.",
+            "ar": "إجمالي تكلفة المشروع = 4,000,000 + 10,000,000 + 2,000,000 = 16,000,000. وLTC = 12,000,000 ÷ 16,000,000 × 100 = 75%. ولا تستخدم القيمة بعد الإنجاز هنا؛ فذلك مقام LTV."
+          },
+          "terms": [
+            "ltc"
+          ]
+        },
+        {
+          "id": "cre-a-q26",
+          "type": "calc",
+          "q": {
+            "en": "The same 12,000,000 development loan sits on a project with an as-completed (stabilised) value of 20,000,000. What is the as-completed LTV, in percent?",
+            "ar": "قرض التطوير نفسه البالغ 12,000,000 يقع على مشروع قيمته بعد الإنجاز (بعد الاستقرار) 20,000,000. كم تبلغ نسبة LTV بعد الإنجاز بالمئة؟"
+          },
+          "answer": 60,
+          "tolerance": 0.05,
+          "unit": "%",
+          "decimals": 1,
+          "explain": {
+            "en": "As-completed LTV = 12,000,000 ÷ 20,000,000 × 100 = 60%. On the earlier 16,000,000 cost stack the same loan was 75% LTC. Value and cost are different denominators.",
+            "ar": "LTV بعد الإنجاز = 12,000,000 ÷ 20,000,000 × 100 = 60%. وعلى مكدس التكلفة السابق 16,000,000 كان القرض نفسه LTC بنسبة 75%. فالقيمة والتكلفة مقامان مختلفان."
+          },
+          "terms": [
+            "ltv",
+            "ltc"
+          ]
+        },
+        {
+          "id": "cre-a-q27",
+          "type": "mc",
+          "q": {
+            "en": "If you were a construction lender on the development project above (75% LTC, 60% as-completed LTV), which metric would you mainly use to size the loan?",
+            "ar": "إذا كنت مقرض إنشاء على مشروع التطوير أعلاه (LTC 75% وLTV بعد الإنجاز 60%)، فأي مقياس تستخدمه أساسًا لتحديد حجم القرض؟"
+          },
+          "options": {
+            "en": [
+              "Only the going-in cap rate",
+              "Only as-completed LTV, because it is lower in this example",
+              "Mainly LTC, while also checking loan-to-(as-completed or stabilised) value",
+              "Mainly the equity multiple of the sponsor"
+            ],
+            "ar": [
+              "معدل الرسملة عند الدخول فقط",
+              "LTV بعد الإنجاز فقط، لأنها الأدنى في هذا المثال",
+              "LTC أساسًا، مع فحص نسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار أيضًا",
+              "مضاعف حقوق الملكية للراعي أساسًا"
+            ]
+          },
+          "answer": 2,
+          "explain": {
+            "en": "Development and construction lenders mainly size on LTC because they are funding cost. In common US practice they also check loan-to-(as-completed or stabilised) value. Here LTC is 75% and as-completed LTV is 60%; both should be reported, and the tighter cap on a term sheet would bind.",
+            "ar": "يحدد مقرضو التطوير والإنشاء الحجم أساسًا على LTC لأنهم يموّلون تكلفة. وفي الممارسة الأميركية الشائعة يفحصون أيضًا نسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار. وهنا LTC 75% وLTV بعد الإنجاز 60%؛ وينبغي ذكر الاثنين، والسقف الأضيق في ورقة الشروط هو الذي يُلزم."
+          },
+          "terms": [
+            "ltc",
+            "ltv"
+          ]
         }
       ]
     },
@@ -2245,6 +2811,29 @@
           },
           "terms": [
             "ebitda"
+          ]
+        },
+        {
+          "id": "cre-e-c09",
+          "title": {
+            "en": "When LTC and as-completed LTV disagree",
+            "ar": "عندما يختلف LTC عن LTV بعد الإنجاز"
+          },
+          "body": {
+            "en": "A development lender may quote both a maximum LTC and a maximum loan-to-(as-completed or stabilised) value. The amount that can actually be lent is the lower of the two. Example: land 5,000,000, hard costs 12,000,000 and soft costs 3,000,000, so total cost is 20,000,000. As-completed value is 25,000,000. If the term sheet allows 70% LTC and 65% as-completed LTV, the LTC cap is 14,000,000 and the LTV cap is 16,250,000, so the loan is sized at 14,000,000. A richer completed value than cost makes LTV look easier than LTC; a weak residual value does the opposite. In common US construction-lending practice both tests are run. Neither ratio is universal law: covenants, interest reserves and cost definitions differ by lender and country, so the term sheet, not a rule of thumb, is the source of the caps.",
+            "ar": "قد يذكر مقرض التطوير حدًا أقصى لـ LTC وحدًا أقصى لنسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار. والمبلغ الذي يمكن إقراضه فعلًا هو الأدنى بينهما. مثال: الأرض 5,000,000، والتكاليف المباشرة 12,000,000، وغير المباشرة 3,000,000، فالتكلفة الإجمالية 20,000,000. والقيمة بعد الإنجاز 25,000,000. وإذا سمحت الشروط بـ LTC بنسبة 70% وLTV بعد الإنجاز بنسبة 65%، فإن سقف LTC هو 14,000,000 وسقف LTV هو 16,250,000، فيُحدد القرض عند 14,000,000. والقيمة المنجزة الأغنى من التكلفة تجعل LTV أسهل من LTC؛ أما القيمة المتبقية الضعيفة فتفعل العكس. وفي الممارسة الأميركية الشائعة لقروض الإنشاء يُجرى الاختباران. وليست أي نسبة قانونًا عامًا: فالعهود واحتياطيات الفائدة وتعريفات التكلفة تختلف بحسب المقرض والدولة، لذا ورقة الشروط — لا قاعدة تقريبية — هي مصدر السقوف."
+          },
+          "takeaway": {
+            "en": "The binding development-loan size is the lower of the LTC cap and the as-completed LTV cap.",
+            "ar": "حجم قرض التطوير المُلزم هو الأدنى بين سقف LTC وسقف LTV بعد الإنجاز."
+          },
+          "source": {
+            "title": "Investopedia: Loan-to-Cost (LTC) Ratio",
+            "url": "https://www.investopedia.com/terms/l/loan-to-cost-ratio-ltc.asp"
+          },
+          "terms": [
+            "ltc",
+            "ltv"
           ]
         }
       ],
@@ -2725,6 +3314,97 @@
             "en": "New RevPAR = 0.80 × 190 = 152, versus 0.75 × 200 = 150 before. Higher occupancy more than offset the lower rate, though extra occupied rooms also add costs.",
             "ar": "RevPAR الجديد = 0.80 × 190 = 152، مقابل 0.75 × 200 = 150 سابقًا. عوّض الإشغال الأعلى السعر الأدنى وزيادة، مع أن الغرف المشغولة الإضافية تضيف تكاليف أيضًا."
           }
+        },
+        {
+          "id": "cre-e-q21",
+          "type": "calc",
+          "q": {
+            "en": "A development project has land of 5,000,000, hard costs of 12,000,000 and soft costs of 3,000,000. As-completed value is 25,000,000. The lender caps the loan at 70% LTC and 65% as-completed LTV. What is the maximum loan, in dollars?",
+            "ar": "مشروع تطوير أرضه 5,000,000، وتكاليفه المباشرة 12,000,000، وغير المباشرة 3,000,000. والقيمة بعد الإنجاز 25,000,000. ويضع المقرض سقفًا للقرض عند LTC 70% وLTV بعد الإنجاز 65%. ما الحد الأقصى للقرض بالدولار؟"
+          },
+          "answer": 14000000,
+          "tolerance": 1,
+          "unit": "$",
+          "decimals": 0,
+          "explain": {
+            "en": "Total cost = 5,000,000 + 12,000,000 + 3,000,000 = 20,000,000. LTC cap = 0.70 × 20,000,000 = 14,000,000. As-completed LTV cap = 0.65 × 25,000,000 = 16,250,000. The lender advances the lower amount, 14,000,000, so the LTC test binds.",
+            "ar": "التكلفة الإجمالية = 5,000,000 + 12,000,000 + 3,000,000 = 20,000,000. سقف LTC = 0.70 × 20,000,000 = 14,000,000. وسقف LTV بعد الإنجاز = 0.65 × 25,000,000 = 16,250,000. ويقدم المقرض المبلغ الأدنى، 14,000,000، إذن اختبار LTC هو المُلزم."
+          },
+          "terms": [
+            "ltc",
+            "ltv"
+          ]
+        },
+        {
+          "id": "cre-e-q22",
+          "type": "calc",
+          "q": {
+            "en": "Using the 14,000,000 loan from the previous development example (total cost 20,000,000, as-completed value 25,000,000), what is the as-completed LTV, in percent?",
+            "ar": "باستخدام القرض 14,000,000 من مثال التطوير السابق (التكلفة الإجمالية 20,000,000 والقيمة بعد الإنجاز 25,000,000)، كم تبلغ نسبة LTV بعد الإنجاز بالمئة؟"
+          },
+          "answer": 56,
+          "tolerance": 0.05,
+          "unit": "%",
+          "decimals": 1,
+          "explain": {
+            "en": "As-completed LTV = 14,000,000 ÷ 25,000,000 × 100 = 56%. LTC on the same loan is 14,000,000 ÷ 20,000,000 = 70%, which was the binding cap. Reporting only one ratio would hide the cushion on value.",
+            "ar": "LTV بعد الإنجاز = 14,000,000 ÷ 25,000,000 × 100 = 56%. وLTC على القرض نفسه = 14,000,000 ÷ 20,000,000 = 70%، وهو السقف المُلزم. وذكر نسبة واحدة فقط يُخفي هامش الأمان على القيمة."
+          },
+          "terms": [
+            "ltv",
+            "ltc"
+          ]
+        },
+        {
+          "id": "cre-e-q23",
+          "type": "mc",
+          "q": {
+            "en": "In common US construction-lending practice, how do development lenders typically use LTC and LTV?",
+            "ar": "في الممارسة الأميركية الشائعة لقروض الإنشاء، كيف يستخدم مقرضو التطوير عادةً LTC وLTV؟"
+          },
+          "options": {
+            "en": [
+              "They use only LTV on today’s unfinished value, and ignore cost",
+              "They mainly size the loan on LTC, and often also cap loan-to-(as-completed or stabilised) value",
+              "US rules require a single nationwide LTC of 80% and no LTV test",
+              "They replace both ratios with the sponsor’s equity multiple"
+            ],
+            "ar": [
+              "يستخدمون LTV فقط على القيمة الحالية غير المنجزة، ويتجاهلون التكلفة",
+              "يحددون حجم القرض أساسًا على LTC، وكثيرًا ما يضعون سقفًا لنسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار",
+              "القواعد الأميركية تفرض LTC وطنية واحدة بنسبة 80% بلا اختبار LTV",
+              "يستبدلون النسبتين بمضاعف حقوق الملكية للراعي"
+            ]
+          },
+          "answer": 1,
+          "explain": {
+            "en": "This is US practice, not a global statute: construction lenders typically size on LTC and also check loan-to-(as-completed or stabilised) value. Limits and cost definitions vary by lender and country; there is no single nationwide 80% rule in this app.",
+            "ar": "هذه ممارسة أميركية، لا قانونًا عالميًا: فعادةً ما يحدد مقرضو الإنشاء الحجم على LTC ويفحصون أيضًا نسبة القرض إلى القيمة بعد الإنجاز أو الاستقرار. والحدود وتعريفات التكلفة تختلف بحسب المقرض والدولة؛ وليس في هذا التطبيق قاعدة وطنية واحدة بنسبة 80%."
+          },
+          "terms": [
+            "ltc",
+            "ltv"
+          ]
+        },
+        {
+          "id": "cre-e-q24",
+          "type": "calc",
+          "q": {
+            "en": "Deal A returns 2.0x in 3 years (IRR ≈ 25.99%) and Deal B returns 2.0x in 7 years (IRR ≈ 10.41%), each as a single exit with no interim cash. By how many percentage points is Deal A’s IRR higher than Deal B’s? Use the figures given.",
+            "ar": "الصفقة A تحقق 2.0x في 3 سنوات (IRR ≈ 25.99%) والصفقة B تحقق 2.0x في 7 سنوات (IRR ≈ 10.41%)، كل منهما دفعة تخارج واحدة بلا نقد مرحلي. بكم نقطة مئوية يرتفع IRR الصفقة A عن الصفقة B؟ استخدم الأرقام المعطاة."
+          },
+          "answer": 15.58,
+          "tolerance": 0.05,
+          "unit": "%",
+          "decimals": 2,
+          "explain": {
+            "en": "25.99 − 10.41 = 15.58 percentage points. The equity multiples are identical at 2.0x; only timing differs. A time-sensitive comparison therefore ranks Deal A well ahead on IRR.",
+            "ar": "25.99 − 10.41 = 15.58 نقطة مئوية. ومضاعفا حقوق الملكية متطابقان عند 2.0x؛ والاختلاف في التوقيت فقط. لذا ترتّب المقارنة الحسّاسة للزمن الصفقة A أمام B بوضوح على أساس IRR."
+          },
+          "terms": [
+            "irr",
+            "equity-multiple"
+          ]
         }
       ]
     }
