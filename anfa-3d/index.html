@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Domaine d'Anfa · 3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="topbar">
+  <div class="group" id="floors">
+    <button data-floor="B">Basement</button>
+    <button data-floor="G">Ground</button>
+    <button data-floor="1">First</button>
+  </div>
+  <div class="group" id="views">
+    <button data-view="walk">Walk</button>
+    <button data-view="plan">Plan</button>
+  </div>
+  <div class="group">
+    <button id="upper" title="Show or hide the floors above">Upper floors</button>
+    <button id="helpbtn" title="Controls">?</button>
+  </div>
+</div>
+<div id="status"><span id="floorname">Ground floor</span><span id="roomname"></span></div>
+<div id="start" class="hidden"><div class="card"><b>Domaine d'Anfa</b><span id="starthint">Click to walk</span></div></div>
+<div id="help" class="hidden">
+  <div class="card">
+    <b>Controls</b>
+    <p class="desk">Walk: click the view, then <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrow keys to move, mouse to look, <kbd>Shift</kbd> to go faster, <kbd>Esc</kbd> to release the mouse.</p>
+    <p class="touch">Walk: left joystick to move, drag on the right side to look.</p>
+    <p>Plan: drag to pan, scroll or pinch to zoom.</p>
+    <p>Floor buttons teleport you to the lift / stair of that floor. Stairs are walkable.</p>
+    <p class="legend"><i class="sw bronze"></i>Location 2 lift (solid bronze, no glass) &nbsp; <i class="sw steel"></i>Dumbwaiter &nbsp; <i class="sw glass"></i>Windows</p>
+    <p class="small">Schematic model built from the final master modification plans. Not a survey; no dimensions are displayed.</p>
+    <button id="helpclose">Close</button>
+  </div>
+</div>
+<div id="joy" class="hidden"><div id="joyknob"></div></div>
+<div id="lookpad" class="hidden"></div>
+<div id="err" class="hidden"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
