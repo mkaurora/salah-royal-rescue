@@ -26,17 +26,23 @@
     <button id="helpbtn" title="Controls">?</button>
   </div>
 </div>
+<div id="minimap" class="hidden" title="Floor plan · tap to expand / collapse"><canvas id="minicv"></canvas><span id="mininame"></span></div>
+<div id="liftpanel" class="hidden"><b>Lift</b><span id="liftstatus"></span>
+  <div class="lb"><button data-lv="1">First</button><button data-lv="G">Ground</button><button data-lv="B">Basement</button></div>
+  <small class="desk">Keys <kbd>1</kbd> Basement · <kbd>2</kbd> Ground · <kbd>3</kbd> First</small></div>
+<div id="loading">Loading furniture…</div>
 <div id="status"><span id="floorname">Ground floor</span><span id="roomname"></span></div>
-<div id="start" class="hidden"><div class="card"><b>Domaine d'Anfa</b><span id="starthint">Click to walk</span></div></div>
+<div id="start" class="hidden"><div class="card"><b>Domaine d'Anfa · v2</b><span id="starthint">Click to walk</span></div></div>
 <div id="help" class="hidden">
   <div class="card">
-    <b>Controls</b>
+    <b>Domaine d'Anfa · 3D model v2</b>
     <p class="desk">Walk: click the view, then <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrow keys to move, mouse to look, <kbd>Shift</kbd> to go faster, <kbd>Esc</kbd> to release the mouse.</p>
     <p class="touch">Walk: left joystick to move, drag on the right side to look.</p>
     <p>Plan: drag to pan, scroll or pinch to zoom.</p>
     <p>Floor buttons teleport you to the lift / stair of that floor. Stairs are walkable.</p>
+    <p>Lift: walk up to its doors to call it, step in and choose a floor (buttons, or keys <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>). The minimap (top right, <kbd>M</kbd>) follows your floor; tap it to enlarge.</p>
     <p class="legend"><i class="sw bronze"></i>Location 2 lift (solid bronze, no glass) &nbsp; <i class="sw steel"></i>Dumbwaiter &nbsp; <i class="sw glass"></i>Windows</p>
-    <p class="small">Schematic model built from the final master modification plans. Not a survey; no dimensions are displayed.</p>
+    <p class="small">Version v2 · furniture and textures: CC0 assets (Poly Haven, Kenney). Schematic model built from the final master modification plans. Not a survey; no dimensions are displayed.</p>
     <button id="helpclose">Close</button>
   </div>
 </div>
